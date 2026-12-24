@@ -1,21 +1,78 @@
-# 💫 About Me:
-        Hi there, I'm Noureldeen Zayan! 👋<br>         Front-End & UI Developer | FinTech Enthusiast<br><br>I bridge the gap between Finance and Technology. Currently pursuing a Bachelor’s in Business Administration at Menoufia University (Class of '2027), while building intuitive web interfaces tailored for the financial sector.<br><br>🔭 Focus: Front-End Development (HTML, CSS, JavaScript) & Trading Technologies.<br>💼 Open to: Freelance projects and collaborations in Web Dev & Financial Tech.<br>📫 Contact: noureldeen.fn@gmail.com
+# Hi there, I'm Noureldeen Zayan! 👋
 
+**Software Quality Control (QC) & SDET | Java, Selenium & TestNG Automation | Full-Stack Web Developer (React / Next.js)**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noureldeen-zayan/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=noureldeen.fn@gmail.com) 
+Software Quality Control Engineer (QC) with a solid programming foundation in Java and modern full-stack web development (React / Next.js / MEAN). Focused on ensuring software reliability, performance, and seamless user experiences through rigorous manual, API, mobile, and automated testing.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-%23ff5a5f.svg?style=for-the-badge&logo=Airbnb&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=noureldeen-fn&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=noureldeen-fn&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=noureldeen-fn&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Currently pursuing a Bachelor's Degree in Business Administration at Minufiya University (Class of 2027) and working as a Software Tester Intern at **puresoft**.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=noureldeen-fn&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🧪 **Automation Testing:** Java, Selenium WebDriver, TestNG, Maven (Page Object Model)
+- 📋 **Manual & Static Testing:** Test planning, scenario design, BVA, Equivalence Partitioning & defect lifecycle reporting
+- 🔌 **API Verification:** Functional, regression & status verification across RESTful endpoints with Postman
+- 💻 **Engineering Advantage:** Frontend & full-stack background enabling rapid DOM/state root-cause analysis and shift-left collaboration
+- 🌐 **Portfolio:** [noureldeen.me](https://noureldeen.me)
+- 📫 **Contact:** [noureldeen.fn@gmail.com](mailto:noureldeen.fn@gmail.com)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=noureldeen-fn&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Socials
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://noureldeen.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noureldeen-zayan/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:noureldeen.fn@gmail.com)
+
+---
+
+## 💻 Skills & Tech Stack *(synced with LinkedIn order)*
+
+![Quality Control](https://img.shields.io/badge/Quality_Control-1F2937?style=for-the-badge)
+![Quality Assurance](https://img.shields.io/badge/Quality_Assurance-1F2937?style=for-the-badge)
+![Selenium WebDriver](https://img.shields.io/badge/Selenium_WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
+![Postman API](https://img.shields.io/badge/Postman_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Test Automation](https://img.shields.io/badge/Test_Automation-334155?style=for-the-badge)
+![Manual Testing](https://img.shields.io/badge/Manual_Testing-334155?style=for-the-badge)
+![API Testing](https://img.shields.io/badge/API_Testing-334155?style=for-the-badge)
+![Selenium Testing](https://img.shields.io/badge/Selenium_Testing-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Test Automation Frameworks](https://img.shields.io/badge/Test_Automation_Frameworks-334155?style=for-the-badge)
+![Software Testing](https://img.shields.io/badge/Software_Testing-334155?style=for-the-badge)
+![Software Testing Life Cycle (STLC)](https://img.shields.io/badge/Software_Testing_Life_Cycle_(STLC)-334155?style=for-the-badge)
+![Software Quality](https://img.shields.io/badge/Software_Quality-334155?style=for-the-badge)
+![Mobile Testing](https://img.shields.io/badge/Mobile_Testing-334155?style=for-the-badge)
+![Software Development Life Cycle (SDLC)](https://img.shields.io/badge/Software_Development_Life_Cycle_(SDLC)-334155?style=for-the-badge)
+![React.js](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose ODM](https://img.shields.io/badge/Mongoose_ODM-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![Bootstrap (Framework)](https://img.shields.io/badge/Bootstrap_(Framework)-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Full-Stack Development](https://img.shields.io/badge/Full--Stack_Development-0F172A?style=for-the-badge)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Front-End Development](https://img.shields.io/badge/Front--End_Development-0F172A?style=for-the-badge)
+![FinTech](https://img.shields.io/badge/FinTech-047857?style=for-the-badge)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Business Development](https://img.shields.io/badge/Business_Development-1E3A8A?style=for-the-badge)
+
+---
+
+## 🧪 Highlighted QA & Web Projects
+
+- **[Swag Labs — Selenium & TestNG Automation Suite](https://github.com/Marwan-tamer17/Swag-Labs)** *(DEPI Graduation Project · 1,025 Test Cases, 181 Bugs · Java, Selenium WebDriver, TestNG, Maven)*
+- **[NovaMart E-Commerce — Team QA Testing Portfolio](https://github.com/mohamedesmael83/Nova-Mart-Software-Testing)** *(Automation, Manual & Mobile Testing)*
+- **[BODE Real Estate Investment](https://www.bode-eg.com/)** *(Corporate Web Platform · HTML5, Tailwind CSS, JavaScript, SEO)*
+- **[Personal Portfolio](https://noureldeen.me)** *(Bilingual EN/AR · Next.js, TypeScript, Tailwind CSS)*
